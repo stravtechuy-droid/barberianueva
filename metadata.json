@@ -1,0 +1,6 @@
+{
+  "name": "Stravtech - IA para Barberías",
+  "description": "Automatización con Inteligencia Artificial para barberías en Uruguay. Responde, agenda y vende por WhatsApp las 24 horas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
